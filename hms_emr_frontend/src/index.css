@@ -1,0 +1,7 @@
+.active-btn-class {
+    background: #ffff80;
+    color: #000;
+}
+.patient-visit-form .error-message{
+    text-transform: capitalize;
+}

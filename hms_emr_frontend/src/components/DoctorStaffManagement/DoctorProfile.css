@@ -1,0 +1,98 @@
+.doctor-profile-section .edit-profile {
+    display: flex
+;
+    height: 65px;
+    justify-content: center;
+    position: relative;
+}
+
+.doctor-profile-section .my-profile-avtar-img {
+    position: absolute;
+}
+.doctor-profile-section .my-profile-avtar-img {
+    height: 125px !important;
+    width: 125px !important;
+}
+.doctor-profile-section .avatar {
+    border-radius: 50%;
+    height: 125px;
+    vertical-align: middle;
+    width: 125px;
+}
+
+.doctor-profile-section .avatar-edit {
+    position: absolute;
+}
+
+.doctor-profile-section .circle-background-my-profile {
+    align-items: center;
+    background-color: #fff;
+    border-radius: 50%;
+    box-shadow: 0 2px 4px #0000001a;
+    display: flex
+;
+    height: 20px;
+    justify-content: center;
+    left: 49px;
+    position: relative;
+    top: 88px;
+    width: 20px;
+}
+
+.doctor-profile-section .circle-background-my-profile .fa {
+    color: #ee0a89;
+    font-size: 13px !important;
+    font-weight: 700 !important;
+}
+
+.doctor-profile-section .card .card-body {
+    background-color: initial;
+    padding: 30px;
+}
+
+.doctor-profile-section .avatar-edit> input {
+    align-items: center;
+    border: 2px dashed #0658c2;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    flex-grow: 0;
+    top: -60%;
+    height: 125px !important;
+    max-width: 135px !important;
+    min-width: 135px !important;
+    opacity: 0;
+    position: absolute;
+    left: -50px;
+}
+
+.doctor-profile-section .useredit-form .card-body {
+    padding: 10px;
+}
+
+.doctor-profile-section .small-err{
+    color: red;
+}
+
+.form-control:focus {
+    box-shadow: none !important;
+    color: var(--input-field-color) !important;
+    outline: none !important;
+}
+
+.form-select:focus {
+    box-shadow: none !important;
+    color: var(--input-field-color) !important;
+    outline: none !important;
+}
+
+.gender-select option:disabled {
+    color: #6c757d; /* Bootstrap default placeholder color */
+  }
+  
+
+.doctor-profile-section .btn-section{
+  display: flex;
+  justify-content: flex-end;
+  gap: 20px;
+}

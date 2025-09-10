@@ -1,0 +1,266 @@
+/* Reset and Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f0f5ff;
+    background-image: url(hospital.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    width: 100vw;
+    overflow: hidden;
+    position: relative;
+}
+
+/* Create an overlay filter */
+body::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.1); /* Adjust opacity and color */
+    backdrop-filter: blur(3px); /* Blur effect */
+    z-index: -1; /* Keeps it behind other content */
+}
+
+
+/* Header */
+header {
+    width: 100%;
+    background-color: #2d2d2d;
+    padding: 10px 20px; /* Reduced padding for smaller screens */
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    height: 50px;
+    width: auto;
+}
+
+/* Buttons */
+.appointment-btn,
+.services-btn,
+.book-btn {
+    border: none;
+    padding: 12px 25px; /* Reduced padding for smaller screens */
+    border-radius: 20px;
+    font-size: 16px; /* Reduced font size for smaller screens */
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin: 5px; /* Added margin for better spacing */
+}
+
+/* Button Hover Effects */
+.appointment-btn:hover,
+.services-btn:hover,
+.book-btn:hover {
+    transform: scale(1.05); /* Slightly reduced scale for smoother transition */
+    box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.3);
+}
+
+.appointment-btn {
+    background-color: #ffffff;
+    color: black;
+    border: 1px solid black;
+}
+
+.services-btn {
+    background-color: #ffffff;
+    margin-top: 10px;
+    border: 1px solid black; /* Reduced margin for smaller screens */
+}
+
+.book-btn {
+    width: 250px; /* Increases button width */
+    height: 100px; /* Increases button height */
+    font-size: 18px; /* Increases text size */
+    padding: 15px 20px; /* Adds spacing inside button */
+    display: flex; /* Aligns icon and text properly */
+    align-items: center; /* Centers content vertically */
+    justify-content: center; /* Centers content horizontally */
+    gap: 10px; /* Adds space between the icon and text */
+    border-radius: 8px; /* Optional: Rounds button corners */
+    cursor: pointer; /* Makes it look clickable */
+}
+
+/* Button Colors */
+.book-btn.dark {
+    background-color:#ffffff;
+    color: black;
+    border: 1px solid black;
+    
+}
+
+.book-btn.light {
+    background-color: #ffffff;
+    color: black;
+    border: 1px solid black;
+}
+
+.book-btn.blue {
+    background-color: #ffffff;
+    color: black;
+    border: 1px solid black;
+}
+
+/* Hero Section */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 30px; /* Reduced padding for smaller screens */
+    min-height: 100vh;
+}
+
+.content {
+    max-width: 50%;
+}
+.content-container {
+    margin-bottom: 10px;
+    margin-top: -50px;
+}
+
+.tagline {
+    color: #000000;
+    font-weight: bolder;
+    text-transform: uppercase;
+    font-size: 18px; /* Reduced font size for smaller screens */
+}
+
+h1 {
+    font-size: 36px; /* Reduced font size for smaller screens */
+    color: #1d2a72;
+    margin: 10px 0;
+}
+
+.description {
+    font-size: 16px; /* Reduced font size for smaller screens */
+    color: #2a2340;
+    margin-top: 15px; /* Reduced margin for smaller screens */
+    max-width: 600px;
+    font-weight: bold;
+}
+
+/* Appointments Section */
+.appointments {
+    position: absolute;
+    bottom: 30px; /* Adjusted position for smaller screens */
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 15px; /* Reduced gap for smaller screens */
+}
+
+/* Image Styling */
+.image-container img {
+    width: 300px; /* Reduced width for smaller screens */
+    border-radius: 10px;
+}
+
+/* --- RESPONSIVE DESIGN --- */
+
+/* For Large Screens (1440px) */
+@media (max-width: 1440px) {
+    .hero {
+        padding: 40px;
+    }
+    .content {
+        max-width: 60%;
+    }
+}
+
+/* For Medium Screens (1024px) */
+@media (max-width: 1024px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+    .content {
+        max-width: 80%;
+    }
+    .image-container img {
+        width: 280px; /* Further reduced width for medium screens */
+    }
+}
+
+/* For Tablets (768px) */
+@media (max-width: 768px) {
+    .hero {
+        padding: 20px;
+    }
+    h1 {
+        font-size: 32px; /* Further reduced font size for tablets */
+    }
+    .description {
+        font-size: 15px; /* Further reduced font size for tablets */
+    }
+    .book-btn {
+        padding: 12px 25px; /* Further reduced padding for tablets */
+        font-size: 16px; /* Further reduced font size for tablets */
+    }
+    .appointments {
+        bottom: 20px; /* Adjusted position for tablets */
+    }
+}
+
+/* For Small Screens (550px) */
+@media (max-width: 550px) {
+    .hero {
+        padding: 60px;
+    }
+    .content {
+        max-width: 90%;
+    }
+    .image-container img {
+        width: 250px; /* Further reduced width for small screens */
+    }
+    .appointments {
+        flex-direction: column;
+        bottom: 15px; /* Adjusted position for small screens */
+        gap: 10px; /* Further reduced gap for small screens */
+    }
+    .tagline {
+        font-size: 16px; /* Further reduced font size for small screens */
+    }
+    h1 {
+        font-size: 28px; /* Further reduced font size for small screens */
+    }
+    .description {
+        font-size: 14px; /* Further reduced font size for small screens */
+    }
+    .book-btn {
+        padding: 10px 20px; /* Further reduced padding for small screens */
+        font-size: 14px; /* Further reduced font size for small screens */
+    }
+}
+
+/* For Extra Small Screens (360px) */
+@media (max-width: 375px) {
+    h1 {
+        font-size: 24px; /* Further reduced font size for extra small screens */
+    }
+    .description {
+        font-size: 13px; /* Further reduced font size for extra small screens */
+    }
+    .book-btn {
+        padding: 8px 16px; /* Further reduced padding for extra small screens */
+        font-size: 13px; /* Further reduced font size for extra small screens */
+    }
+    .appointments {
+        bottom: 10px; /* Adjusted position for extra small screens */
+    }
+}

@@ -1,0 +1,110 @@
+.video-call-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px;
+    min-height: 100vh;
+    background-color: #f4f4f9;
+    font-family: Arial, sans-serif;
+  }
+  
+  /* Main video area */
+  .video-area {
+    position: relative;
+    width: 100%;
+    max-width: 850px;
+    aspect-ratio: 16 / 9;
+    background-color: #000;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  }
+  
+  /* Fullscreen video */
+  .main-video {
+    width: 100%;
+    height: 100%;
+    background-color: #ccc;
+    object-fit: cover;
+    transition: all 0.3s ease;
+  }
+  
+  .main-video.remote {
+    background-color: #d1e7dd;
+  }
+  
+  .main-video.local {
+    background-color: #f0f0f0;
+  }
+  
+  /* Floating video (smaller one in corner) */
+  .floating-video-wrapper {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    width: 200px;
+    height: 140px;
+    border: 2px solid white;
+    border-radius: 10px;
+    overflow: hidden;
+    background-color: #000;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    cursor: pointer;
+  }
+  
+  .floating-video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    background-color: #888;
+  }
+  
+  /* Labels */
+  .label {
+    position: absolute;
+    bottom: 5px;
+    left: 5px;
+    background: rgba(0, 0, 0, 0.6);
+    color: #fff;
+    padding: 4px 8px;
+    font-size: 14px;
+    border-radius: 4px;
+  }
+  
+  .doctor-label {
+    top: 10px;
+    left: 10px;
+    bottom: unset;
+  }
+  
+  .local {
+    top: 10px;
+    left: 10px;
+    bottom: unset;
+  }
+  
+  /* Button */
+  .button-wrapper {
+    margin-top: 30px;
+  }
+  
+  .leave-btn {
+    background-color: #dc3545;
+    color: #fff;
+    padding: 12px 35px;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+  }
+  
+  .leave-btn:hover {
+    background-color: #c82333;
+  }
+  
+
+
+  /* =================================== */
+
+  
